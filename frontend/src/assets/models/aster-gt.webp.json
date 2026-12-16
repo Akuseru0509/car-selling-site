@@ -1,0 +1,8 @@
+{
+  "tool": "image_gen",
+  "model": "Aster GT",
+  "type": "Grand tourer",
+  "prompt": "Use case: product-mockup. Create a precisely aligned 3072 by 1024 pixel automotive catalog photography strip, a very wide 3:1 canvas divided into THREE EXACTLY EQUAL SQUARE PANELS, no lines between them. Every panel shows the SAME fictional unbranded vehicle model: a sculpted long-hood two-door grand touring coupe, low roof, broad oval grille, slim horizontal LED headlamps, large five-spoke wheels. LEFT PANEL: glossy pearl WHITE paint. CENTER PANEL: glossy jet BLACK paint. RIGHT PANEL: glossy medium metallic GRAY paint, noticeably lighter than black. All three vehicles must be completely identical in body shape, grille, headlights, wheels, lens, camera position, size, lighting and environment; only exterior paint changes. Front three-quarter view, nose points toward the left, whole vehicle visible inside EACH panel with generous horizontal and vertical safe margins. Each car spans approximately 78 percent of its panel width and sits centered at 55 percent panel height. Seamless cool pale gray #F0F3F7 studio cyclorama and floor, realistic soft contact shadow, diffuse daylight softboxes, refined realistic automotive product photography. No real manufacturer marks, logos, badges, text, labels, prices, people, dividers or watermarks. Keep each car and its shadow fully contained in its own equal-width panel; do not make a single scene of three adjacent cars. This is one consistent concept-model reference sheet for an interactive color selector.",
+  "layout": "Three equal columns: White, Black, Gray.",
+  "usage": "Illustrative concept vehicle; not dealership inventory."
+}

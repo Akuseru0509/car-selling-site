@@ -1,5 +1,13 @@
 # React + TypeScript + Vite
 
+## Application routes
+
+- `/`: showroom landing image, model collection, and service introductions.
+- `/models`: concept model specifications, color views, and clearly labeled sample prices in VND.
+- `/services`: mock test-drive or maintenance request form with validation, review, and a clearly labeled demo confirmation.
+
+Run `npm run dev` here. The service-request flow is entirely frontend-only: no API calls, backend server, or persistence are required. Completing the demo creates a temporary `DEMO-` reference in component state; nothing is sent or saved.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
